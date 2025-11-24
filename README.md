@@ -1,0 +1,2 @@
+# Ablama
+Gulshen ablam icin
